@@ -1,5 +1,5 @@
 ---
-title: Specification pattern in Python: composable business rules
+title: "Specification pattern in Python: composable business rules"
 ---
 
 # pyspecification
