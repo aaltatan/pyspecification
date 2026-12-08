@@ -4,7 +4,7 @@ site_url: https://aaltatan.github.io/pyspecification/
 repo_url: https://github.com/aaltatan/pyspecification
 repo_name: aaltatan/pyspecification
 edit_uri: edit/main/docs/
-copyright: GPL-3.0-or-later
+copyright: MIT
 
 theme:
   name: material

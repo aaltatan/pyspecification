@@ -1238,8 +1238,4 @@ If you want a rule system that feels Pythonic, composable, and lightweight, `pys
 
 ## License
 
-This project is licensed under the GNU General Public License v3.0 or later.
-
-See the full text in [LICENSE](LICENSE).
-
-The project is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU GPL v3 for more details.
+MIT. See [LICENSE](LICENSE).
