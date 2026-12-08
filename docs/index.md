@@ -1,3 +1,7 @@
+---
+title: Specification pattern in Python: composable business rules
+---
+
 # pyspecification
 
 **Business rules as small, typed, composable predicates.**
