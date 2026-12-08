@@ -1,5 +1,7 @@
 # pyspecification
 
+![pyspecification banner](https://raw.githubusercontent.com/aaltatan/pyspecification/main/.github/social-preview.png)
+
 A lightweight, typed Python library for composing business rules as reusable, executable predicates.
 
 **Documentation: <https://aaltatan.github.io/pyspecification/>**
